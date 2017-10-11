@@ -7,10 +7,7 @@ This simple but powerful philosophy has continued in my work as my role as a dat
 
 A human touch could be the key to solve and progress the field of data science.  This is one of the reasons why the MBDS program has really excited me. It covers subjects from economics & sociology to psychology and neuroscience. This wide range of specializations and ability to freely choose are in my belief the key strength to the program. I plan to focus on solving problems.In my belief, hint of behavioural economics could enforce better data collection. A hint of neuroeconomics could help understand the psyche of churned customer. Though the course is new, it could become a fundamental course to achieve great things for people in future.
 
-From all my experiences till now, I have strong belief that University of pennyslvania  will be the best place for me to achieve my goals. The course of “” is a great course that contains the necessary elements which could help in solving the AI puzzle. The specialisations  in risk and decision behavior are .I have a strong belief that 
-I
-
-Another reason i believe Upenn is a great fit for me is the sense of comradarie and helpfulness in the institution. With a different race, nationality and across continents, i messaged a student currently in the program to understand it better.  I had not an ounce of relation with the student, but what amazed me is that i got a message back She patiently answered all my questions and promised to help me with my queries in the future. This is a very important value in an institution and something i respect. I will certainly uphold and continue this virtue if given a chance.
+Another reason I believe Upenn is a great fit for me is the sense of camaraderie and helpfulness in the institution. I observed this when i messaged a student currently in the program to understand the program better. With me being a complete stranger with a different nationality, race and across several continents, I was amazed that i got a message back answering all my queries and promising to help in the future. She patiently answered all my questions and promised to help me with my queries in the future. This is a very important value in an institution and something i respect. I will certainly uphold and continue this virtue if given a chance.
 
 
 
