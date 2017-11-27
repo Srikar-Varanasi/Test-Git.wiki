@@ -16,4 +16,6 @@ What you plan to do? Social problems, diversity factor
 
 SOP
 
-When i was working in APARD (. I had found out that the records of immunisation, health chekups of children inindia are written on paper. Each of these files are annually loaded and shipped. Bobody knows where and what is done with them. Loads of these are missing everyday. Imagine, millions of these records, rotting in warehouses. 
+When i was working in APARD (. I had found out that the records of immunisation, health chekups of children inindia are written on paper. Each of these files are annually loaded and shipped. Bobody knows where and what is done with them. Loads of these are missing everyday. Imagine, 1.5 million records per month, rotting in warehouses put to some use. If we precicely know the status of every child, predict the necessities of vacccines, double down on . It is my hope that this process is taken up. I believe the Masters  in MIMS will help in this quest.
+
+
