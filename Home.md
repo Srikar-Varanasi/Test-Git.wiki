@@ -18,7 +18,8 @@ The team and sharing philosophy has contined with me through my work as well. I 
 
 Story towards ethics
 Underlying all the potential future is responsibility and human experience. It is very essential to consider ethics and I am happy that "" includes subject XXX that can help us navigate the path of data science efficiently.
-My learning has constantly improved. My experience in volunteering, has opened up the potential scope of data science. I have consistently tested the required skills at my college and at my job. 
+
+My learning has constantly improved. My experience in volunteering, has opened up the potential scope of data science. I have consistently tested the required skills at my college and at my job. At this step, I believe that taking up further studies would expand my knowledge, especially 
 
 
 
