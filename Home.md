@@ -7,12 +7,7 @@ I have a belief that any discipline should strive towards solving real life prob
 
 Transition to job
 Job and need to move as a team, manager of team of 8
-The team and sharing philosophy has continued with me through my work as well. I currently work at a startup which focuses on data analytics and consulting. I was part of the founding team of data science, where we build from scratch all the processes and shaped the team. I now lead a team of 3 data scientists and manage working on a platform. Throughout my work, I have focussed on delivering clients real value thorugh data. We have written algorithms which could potentiall help clients save XX% of risky customer for loan, help prioritise leads. We need to keep in mind ethics (COurse here) We wanted to add value into clients real business problems. I have been part of founding data data science team in my office. I now lead a team of 8 consisting of data scientists, data engineers and software engineers.
-
-
-
-
-
+The team and sharing philosophy has continued with me through my work as well. I currently work at a startup which focuses on data analytics and consulting. I was part of the founding team of data science, where we build from scratch all the processes and shaped the team. I now lead a team of 3 data scientists and manage working on a platform. Throughout my work, I have focussed on delivering clients real value thorugh data. We have written algorithms which could potentiall help clients save XX% of risky customer for loan, help prioritise leads. We need to keep in mind ethics (COurse here) We wanted to add value into clients real business problems.
 
 
 Shortcomings
