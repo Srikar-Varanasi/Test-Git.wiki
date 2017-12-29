@@ -1,3 +1,9 @@
+WHat i want to add
+Be more yourself
+First time i got
+second time i got
+
+I got promoted thrice to manager in a short span of 1.5 years
 “Power to improve 18 million lives of children every year”
 
 It is my belief that efficient data usage can have a tremendous impact on human lives. This belief was cemented during my work as a volunteer at APARD, a government organization established for rural development. I helped collect data on the status of sanitation and water supply in villages around Hyderabad city. This simple data collection has enabled the organization to understand the pain points and take the necessary steps for improvement. During my work at APARD, I came across the practice where the information of the infant health check-ups are stored on paper. These files are stored in warehouses never to see the light of day again. With a proper data management and efficient use of data science, I am sure we can predict the outbreak of diseases, keep a check on immunization effort and much more. A step in this direction will impact lives of millions of children which is absolutely critical, with India having one of the highest child mortality rates. Solving any real-life problems requires skills to efficiently tackle data and I believe University of Virginia is the best suited to guide me on this path.
