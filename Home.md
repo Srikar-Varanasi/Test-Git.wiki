@@ -1,3 +1,33 @@
+Cargo-culting: During the world war 2, US and Japanese armed forces used to temporarily reside in islands of the pacific. They used to receive their resources such as food, water and tents from airdrops.They also shared these resources with the native inhabitants of the pacific islands. When the forces left after the war, the natives built planes and human figures out of straw expecting to receive the gift of cargo. This may seem irrational to us as we know that cargo doesn’t just fall out of the sky and there are lot of logistics to make it work smoothly.  But more often than not, we apply isolated facts such as linking planes on the ground to cargo drops and build mental models around them.
+
+We tend to be biased with one set of facts and try to solve problems while only using them. However, when we expand our knowledge working in different fields, it could lead to something exciting.I experienced this first hand,  when I was working on a project in pharmacy department during my under-graduation. I majored in computer science but was working on a problem of classifying potentially new “Kinases”(a major component which helps in regulating protein activity) into correct groups. We approached the problem using traditional machine learning techniques but it was not sufficient in helping us achieve the required accuracy. We then approached the problem from the biological field of view and combined it with algorithms in machine learning. As a result, We successfully solved the problem and also published a research paper on the topic. This experience helped reinforce my view that the focus of any problem should be fully dedicated into solving it by completely utilizing any means possible.
+
+This simple but powerful philosophy has continued in my work as a data scientist. I have partnered with clients from wide range of industries such as finance, real estate and retail. I was able to work on variety of problems and was constantly amazed by the value addition through data. For instance, helping companies recognize potential customers who could could leave their subscription, helping real estate brokers target very specific clients who can close the deal are some critical problems core to a company’s survival. A typical data science project could involve cleaning the data, building and testing the model where we estimate the potential accuracy and deploy the model when we see it ready. But along the way, I have a found that there was a missing piece in data science puzzle. 
+
+We could build the best model with great accuracies, but it still could not help solve the actual problem. A solution from data science does not end at deploying a model, but it is an iterative process of constant usage and improvement which could be missed if the real stake-holders are forced to use them. We have to turn to other sciences which could become the key for the progress of this field. This is one of the reasons why the MBDS program has really excited me. It covers subjects from economics & sociology to psychology and neuroscience. This wide range of specializations and ability to freely choose are in my belief the key strength to the program. A hint of behaviorism could enforce better data collection. Neuroeconomics could help understand the psyche of churned customer. Though the MBDS course is new, it could potentially become a necessary catalyst to many disciplines. 
+
+Another reason I believe Upenn is a great fit for me is the sense of camaraderie and helpfulness in the institution. I observed this when i messaged a student currently in the program to understand the program better. With me being a complete stranger with a different nationality, race and across several continents, I was amazed that i got a message back answering all my queries and promising to help in the future. She patiently answered all my questions and promised to help me with my queries in the future. This is a value i respect. I will certainly uphold and continue this virtue if given a chance.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Data holds the power to impact millions of lives. This belief was cemented by various experiences throughout my life. One such instance was in the year 2014 when I was working as a volunteer at APARD, a state government organization established for rural development. My work consisted of collecting data on the status of sanitation and water supply in villages around Hyderabad city in order to recognize the problems being faced and the effect of the current government programs at a grass-roots level. I have helped conduct surveys along with fellow volunteers to understand this situation. I have also worked on aggregating the historical records and surveys to observe the trends and understand the highly vulnerable regions. My experience at APARD has amazed me that a simple act of data collection had the potential to better the lives of countless people.
 
