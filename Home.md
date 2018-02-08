@@ -1,11 +1,20 @@
+Why you want to do it?
+
+Many experiences in my life, either accidentally or by choice, have led to my belief that data is a tremendous resource and data science will be a driving force in solving various problems. While I was working at APARD, I came across the practice where the information of the infant health check-ups are stored on paper. These files are stored in warehouses never to see the light of day again. With a proper data management and efficient use of data science, I am sure we can could help accurately predict the outbreak of diseases, keep a check on immunization effort and much more. A step in this direction will impact lives of millions of children which is absolutely critical for my country, which has one of the highest child mortality rates. I plan to use my graduate education to broaden my knowledge which will expand my means to solve social and business problems.
+
+My first experience with behavioral economics was in 2015, where I came across an online course taken by. One key takeaway U had was Humans were .Dilip Soman (University of toronto) I was amazed at people's choices framed with XXX paradox. Ellsberg paradox
+
+How is Upenn helping it?
+
 What they are looking for?
+What will you give back?
+It is a new and exciting field and I will be in fore-front during this budding phase.
+
 
 How is MBDS going to help
 Why are you excited to join?
-My first experience with behavioral economics was in 2015, where I came across an online course taken by. One key takeaway U had was Humans were . I was amazed at people's choices framed with XXX paradox.
 
 My experience in data science has increased my love in this field. I was able to see direct impact of data. 
-It is a new and exciting field and I will be in fore-front during this budding phase.
 
 Cargo-culting: During the world war 2, US and Japanese armed forces used to temporarily reside in islands of the pacific. They used to receive their resources such as food, water and tents from airdrops.They also shared these resources with the native inhabitants of the pacific islands. When the forces left after the war, the natives built planes and human figures out of straw expecting to receive the gift of cargo. This may seem irrational to us as we know that cargo doesn’t just fall out of the sky and there are lot of logistics to make it work smoothly.  But more often than not, we apply isolated facts such as linking planes on the ground to cargo drops and build mental models around them.
 
