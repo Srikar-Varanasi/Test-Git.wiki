@@ -1,5 +1,7 @@
 Why you want to do it?
 
+My first tryst with behavioral economics, was in 2015 through an online course by prof. Dilip Soman from University of Toronto. I was intrigued by the description of the course and decided to give it a try.  I was amazed at concept of Ellsberg paradox and how we are not very rational with our choices. The course has showed me a new discipline and new way of thinking to solve problems.  
+
 Many experiences in my life, either accidentally or by choice, have led to my belief that data is a tremendous resource and data science will be a driving force in solving various problems. While I was working at APARD, I came across the practice where the information of the infant health check-ups are stored on paper. These files are stored in warehouses never to see the light of day again. With a proper data management and efficient use of data science, I am sure we can could help accurately predict the outbreak of diseases, keep a check on immunization effort and much more. A step in this direction will impact lives of millions of children which is absolutely critical for my country, which has one of the highest child mortality rates. I plan to use my graduate education to broaden my knowledge which will expand my means to solve social and business problems.
 
 My first experience with behavioral economics was in 2015, where I came across an online course taken by. One key takeaway U had was Humans were .Dilip Soman (University of toronto) I was amazed at people's choices framed with XXX paradox. Ellsberg paradox
