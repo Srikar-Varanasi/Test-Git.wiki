@@ -1,3 +1,12 @@
+What they are looking for?
+
+How is MBDS going to help
+Why are you excited to join?
+My first experience with behavioral economics was in 2015, where I came across an online course taken by. One key takeaway U had was Humans were . I was amazed at people's choices framed with XXX paradox.
+
+My experience in data science has increased my love in this field. I was able to see direct impact of data. 
+It is a new and exciting field and I will be in fore-front during this budding phase.
+
 Cargo-culting: During the world war 2, US and Japanese armed forces used to temporarily reside in islands of the pacific. They used to receive their resources such as food, water and tents from airdrops.They also shared these resources with the native inhabitants of the pacific islands. When the forces left after the war, the natives built planes and human figures out of straw expecting to receive the gift of cargo. This may seem irrational to us as we know that cargo doesn’t just fall out of the sky and there are lot of logistics to make it work smoothly.  But more often than not, we apply isolated facts such as linking planes on the ground to cargo drops and build mental models around them.
 
 We tend to be biased with one set of facts and try to solve problems while only using them. However, when we expand our knowledge working in different fields, it could lead to something exciting.I experienced this first hand,  when I was working on a project in pharmacy department during my under-graduation. I majored in computer science but was working on a problem of classifying potentially new “Kinases”(a major component which helps in regulating protein activity) into correct groups. We approached the problem using traditional machine learning techniques but it was not sufficient in helping us achieve the required accuracy. We then approached the problem from the biological field of view and combined it with algorithms in machine learning. As a result, We successfully solved the problem and also published a research paper on the topic. This experience helped reinforce my view that the focus of any problem should be fully dedicated into solving it by completely utilizing any means possible.
